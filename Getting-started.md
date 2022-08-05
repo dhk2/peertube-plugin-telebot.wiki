@@ -1,5 +1,6 @@
 ## Step 1: Get a bot
-From : [Telegram\(https://core.telegram.org/bots)
+From : [Telegram](https://core.telegram.org/bots)
+
 [BotFather](https://t.me/botfather) is the one bot to rule them all. It will help you create new bots and change settings for existing ones.
 
 Creating a new bot
@@ -14,12 +15,6 @@ The token is a string along the lines of 110201543:AAHdqTcvCH1vGWJxfSeofSAs0K5PA
 Use the /setdomain command and set it to the domain of the PeerTube instance.
 **optional:**
 /setuserpic with a picture that represents the PeerTube instance
-/setmenu with the following block currently:
-`mute - choose notifications to mute`
-`unmute - choose notification to enable`
-`settings - view user settings`
-`setname - change user name`
-`setsync - configure youtube synchronization`
 
 ## Step 2: Configure plug-in
 Once the telebot plugin is installed, click the settings button to setup the needed data
