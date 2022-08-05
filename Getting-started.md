@@ -13,17 +13,23 @@ The Username is a short name, to be used in mentions and t.me links. Usernames a
 The token is a string along the lines of 110201543:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw that is required to authorize the bot and send requests to the [Bot API](https://core.telegram.org/bots/api). Keep your token secure and store it safely, it can be used by anyone to control your bot.
 
 Use the /setdomain command and set it to the domain of the PeerTube instance.
+
 **optional:**
+
 /setuserpic with a picture that represents the PeerTube instance
 
 ## Step 2: Configure plug-in
 Once the telebot plugin is installed, click the settings button to setup the needed data
 
-Create an account for the bot with administrative access. Use the credentials for that 
+Create a PeerTube account for the bot with administrative access. Use the credentials for that to fill in the appropriate settings.
+
 For Youtube importing to work supply the address of an invidious server
+
 Provide the telegram bot name and key from step 1
 
 optionally provide the UUID of a channel and/or playlist that will automatically alert all telegram enabled users of new videos
+
 Checkboxes used to determine which kind of alerts are muted by default for users. 
+
 ## step 3: profit!
 Users can now create accounts and receive notifications. They can configure their alerts and configure channels to synchronize with youtube
